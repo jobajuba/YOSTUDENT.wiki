@@ -1,3 +1,5 @@
+This app is currently undergoing testing. only authorised users can register. Please do not attempt to sign up if you have not received an invitation to do so.  
+
 What is the right to erasure?
 Under Article 17 of the UK GDPR individuals have the right to have personal data erased. This is also known as the ‘right to be forgotten’.
 
