@@ -58,4 +58,5 @@ For more information about special categories of data please see our Guide to th
 
 [Read more](https://ico.org.uk/for-organisations/guide-to-data-protection/guide-to-the-general-data-protection-regulation-gdpr/individual-rights/right-to-erasure/)
 
-[This email can be used to request to have you data delete](yostudentuk@gmail.com)
+This email can be used to request to have you data delete
+`yostudentuk@gmail.com`
